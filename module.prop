@@ -1,0 +1,6 @@
+id=adreno640_v819_nabu
+name=Xiaomi Pad 5 (nabu) Adreno 640 Hybrid GPU Driver (GLES v819 + Turnip Vulkan 1.4)
+version=v2.1
+versionCode=81921
+author=Tsifrokayf (Qualcomm + Mesa Turnip)
+description=Universal Adreno 640 (nabu / SM8150) GPU driver for all ROMs (MIUI, HyperOS 1-3, LineageOS, AOSP, PixelOS, crDroid, Android 11-16): OpenGL ES 3.2 V@0819.0.2 + OpenCL 3.0 + Mesa Turnip V32 Vulkan 1.3.363 / 1.4.0 (194 extensions). Stock C2D2 & app_profiles preserved.
